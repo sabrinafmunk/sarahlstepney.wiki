@@ -1,14 +1,10 @@
 Drilling instruments are really important for expert technicians. These power tools are many and they perform differently, since each has its distinctive design. The tool press device is of all the varieties of drill gadgets you can purchase. This particular device has some other names like a pillar tool, a bench tool or maybe a pedestal drill. Generally, the device features a fixed design so that its pillar or maybe column connects to a base. The foundation in this particular situation might be a worktable, a bench, the floor or a stand up. Briefly, the components of this particular drill are:
 
-• A base
-
-• A pillar or perhaps a column
-
-• A spindle or perhaps a quill
-
-• A tool head and
-
-• A table
+* A base
+* A pillar or perhaps a column
+* A spindle or perhaps a quill
+* A tool head and
+* A table
 
 All of the components work in concert to facilitate the job that you decide to do with the tool press. Usually, the tool head is great, with a pair of 3 handles that spread out starting from a central spot. When you switch the handles, they in turn, shift the quill or maybe the chuck as well as the spindle vertically and parallel to the column or maybe the pillar alignment. Obviously, the head run using a great induction motor.
 
